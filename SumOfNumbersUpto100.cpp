@@ -9,4 +9,5 @@ int main() {
         }
     }
     std::cout << "Sum equals: " << numbersum <<"";
+    return 0;
 }
